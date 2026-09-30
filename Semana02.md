@@ -11,7 +11,7 @@ Foi criada a organização do projeto no GitHub: [gestao-SLA-prestadoras-de-serv
 Repositórios informados:
 
 - **Documentação:** [docs](https://github.com/gestao-SLA-prestadoras-de-servico/docs)
-- **Backend:** [docs](https://github.com/gestao-SLA-prestadoras-de-servico/docs)
+- **Backend:** [docs](https://github.com/gestao-SLA-prestadoras-de-servico/backend/tree/develop)
 
 > **Observação:** os endereços informados para Documentação e Backend são iguais. Confirmar o link do repositório Backend.
 
